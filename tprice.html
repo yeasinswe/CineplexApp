@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ticket Price | Cineplex</title>
+
+  <!-- use your existing global stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="main-body">
+  <div class="overlay"></div>
+
+  <!-- Navbar (reuse theme classes) -->
+  <nav class="main-navbar">
+    <img src="images/logo.png" class="nav-logo" alt="Cineplex Logo">
+    <ul class="nav-menu">
+      <li><a href="main.html">Home</a></li>
+      <li><a href="show.html">Showtime</a></li>
+      <li><a class="active" href="buy.html">Buy Tickets</a></li>
+      <li><a href="tprice.html">Ticket Price</a></li>
+      <li><a href="hallinfo.html">Hall Info</a></li>
+      <li><a href="contacts.html">Contacts</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="search-box"><input placeholder="Search movies..."><img src="images/search.png" alt="search"></div>
+      <div class="location-box"><select><option>Bashundhara</option><option>Dhanmondi</option><option>Uttara</option></select><img src="images/location.png" alt="loc"></div>
+    </div>
+  </nav>
+
+  <!-- Page content -->
+  <main style="width:90%; margin:140px auto 80px;">
+    <h1 class="st-title">Ticket Price</h1>
+    <!-- <p class="st-sub">Choose the ticket type and see price details.</p> -->
+
+    <section class="price-cards">
+      <!-- Card 1: VIP -->
+      <div class="price-card-large">
+        <img src="hall images/image.png" alt="VIP ticket image" class="price-pic">
+        <div class="price-info">
+          <h3>VIP</h3>
+          <p class="price-value">BDT 1000</p>
+          <p class="muted">Premium seat with extra legroom and complimentary snacks (subject to hall).</p>
+        </div>
+      </div>
+
+      <!-- Card 2: Special -->
+      <div class="price-card-large">
+        <img src="hall images/halll3.png" alt="Special ticket image" class="price-pic">
+        <div class="price-info">
+          <h3>Special</h3>
+          <p class="price-value">BDT 750</p>
+          <p class="muted">Comfortable seats with priority entry.</p>
+        </div>
+      </div>
+
+      <!-- Card 3: Normal -->
+      <div class="price-card-large">
+        <img src="hall images/hall1.png" alt="Normal ticket image" class="price-pic">
+        <div class="price-info">
+          <h3>Normal</h3>
+          <p class="price-value">BDT 450</p>
+          <p class="muted">Standard seating.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- <p style="margin-top:28px; color:#ddd;">Note: Prices may vary for special premieres, IMAX, 3D or holiday schedules. Always check the selected hall and showtime.</p> -->
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cineplex - Sign Up</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <header>
+    <h1 class="logo">Cineplex</h1>
+  </header>
+
+  <main>
+    <form id="signupForm" class="form-box" novalidate>
+      <h2>Sign Up</h2>
+
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required placeholder="Your full name" />
+
+      <label for="number">Number</label>
+      <input type="tel" id="number" name="number" required placeholder="Phone number" pattern="[0-9]{10,15}" />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required placeholder="example@mail.com" />
+
+      <label for="userid">User ID</label>
+      <input type="text" id="userid" name="userid" required placeholder="Create a User ID" />
+
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        required
+        placeholder="At least 6 chars, upper, lower & special"
+        pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{6,}"
+        title="Must contain at least 6 characters, including uppercase, lowercase, and a special character."
+      />
+
+      <button type="submit" class="glow-btn signup-btn">Create Account</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

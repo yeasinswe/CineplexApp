@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Showtime | Cineplex</title>
+
+  <!-- main theme css (existing) -->
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="main-body">
+
+  <div class="overlay"></div>
+
+  <!-- Navbar - reuse the same classes so theme matches -->
+  <nav class="main-navbar">
+    <img src="images/logo.png" class="nav-logo" alt="logo">
+
+
+    <ul class="nav-menu">
+      <li><a href="main.html" >Home</a></li>
+      <li><a class="active" href="show.html" >Showtimes</a></li>
+       <li><a href="buy.html">Buy Tickets</a></li>
+      <li><a href="tprice.html">Ticket Price</a></li>
+      <li><a href="hallinfo.html">Hall Info</a></li>
+      <li><a href="contact.html">Contacts</a></li>
+    </ul>
+
+
+
+    <div class="nav-right">
+      <div class="search-box">
+        <input type="text" placeholder="Search movies..." />
+        <img src="images/search.png" alt="search">
+      </div>
+
+      <div class="location-box">
+        <select id="hallSelect">
+          <option value="bashundhara">Bashundhara</option>
+          <option value="dhanmondi">Dhanmondi</option>
+          <option value="uttara">Uttara</option>
+        </select>
+        <img src="images/location.png" alt="loc">
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page content -->
+  <div class="showtime-page" style="width: 90%; margin: 140px auto 80px;">
+
+    <h1 class="st-title">Weekly Showtime</h1>
+    <p class="st-sub">[ Choose hall location to view movies & showtimes ]</p>
+
+    <!-- NOTE: below are static blocks. You will edit these blocks to match what movies run in each hall. -->
+    <!-- BASHUNDHARA BLOCK -->
+    <div id="bashundhara-block" class="st-wrapper hall-block">
+      <!-- Movie Box 1 -->
+      <div class="st-box">
+        <img class="st-poster" src="images/movie1.jpg" alt="poster">
+        <div class="st-details">
+          <h2>The Conjuring: Last Rites</h2>
+          <p><strong>Duration:</strong> 2h 15m</p>
+          <p><strong>Genre:</strong> Horror</p>
+          <p><strong>Cast:</strong> Vera Farmiga, Patrick Wilson</p>
+        </div>
+        <div class="st-show">
+          <div class="st-day">
+            <h3>Fri<br><span class="date">5 Dec 2025</span></h3>
+            <button class="st-time">11:00 AM</button>
+            <button class="st-time">01:50 PM</button>
+            <button class="st-time">04:30 PM</button>
+            <button class="st-time">07:10 PM</button>
+            <button class="st-buy-btn">Get Ticket</button>
+          </div>
+
+          <div class="st-day">
+            <h3>Sat<br><span class="date">6 Dec 2025</span></h3>
+            <button class="st-time">11:00 AM</button>
+            <button class="st-time">01:50 PM</button>
+            <button class="st-time">04:30 PM</button>
+            <button class="st-time">07:10 PM</button>
+            <button class="st-buy-btn">Get Ticket</button>
+          </div>
+          <!-- add more day-columns as needed -->
+        </div>
+      </div>
+
+      <!-- Movie Box 2 -->
+      <div class="st-box">
+        <img class="st-poster" src="images/movie2.jpg" alt="poster">
+        <div class="st-details">
+          <h2>Predator Lands</h2>
+          <p><strong>Duration:</strong> 2h 10m</p>
+          <p><strong>Genre:</strong> Action</p>
+          <p><strong>Cast:</strong> Actor A, Actor B</p>
+        </div>
+        <div class="st-show">
+          <div class="st-day">
+            <h3>Fri<br><span class="date">5 Dec 2025</span></h3>
+            <button class="st-time">12:00 PM</button>
+            <button class="st-time">03:00 PM</button>
+            <button class="st-time">06:00 PM</button>
+            <button class="st-buy-btn">Get Ticket</button>
+          </div>
+          <!-- etc -->
+        </div>
+      </div>
+    </div>
+
+    <!-- DHANMONDI BLOCK -->
+    <div id="dhanmondi-block" class="st-wrapper hall-block" style="display:none;">
+      <!-- Put the movie boxes for Dhanmondi here (static). Example: -->
+      <div class="st-box">
+        <img class="st-poster" src="images/movie3.jpeg" alt="poster">
+        <div class="st-details">
+          <h2>Avatar 3</h2>
+          <p><strong>Duration:</strong> 2h 40m</p>
+          <p><strong>Genre:</strong> Sci-Fi</p>
+          <p><strong>Cast:</strong> Sam Worthington</p>
+        </div>
+        <div class="st-show">
+          <div class="st-day">
+            <h3>Fri<br><span class="date">5 Dec 2025</span></h3>
+            <button class="st-time">10:30 AM</button>
+            <button class="st-time">01:30 PM</button>
+            <button class="st-time">04:30 PM</button>
+            <button class="st-buy-btn">Get Ticket</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- UTTARA BLOCK -->
+    <div id="uttara-block" class="st-wrapper hall-block" style="display:none;">
+      <!-- Put the movie boxes for Uttara here (static). Example: -->
+      <div class="st-box">
+        <img class="st-poster" src="images/movie4.jpg" alt="poster">
+        <div class="st-details">
+          <h2>Jawan 2</h2>
+          <p><strong>Duration:</strong> 2h 20m</p>
+          <p><strong>Genre:</strong> Action</p>
+          <p><strong>Cast:</strong> Shah Rukh Khan</p>
+        </div>
+        <div class="st-show">
+          <div class="st-day">
+            <h3>Fri<br><span class="date">5 Dec 2025</span></h3>
+            <button class="st-time">11:15 AM</button>
+            <button class="st-time">02:15 PM</button>
+            <button class="st-time">05:15 PM</button>
+            <button class="st-buy-btn">Get Ticket</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- small inline script to attach the select change even if script.js not loaded yet -->
+  <script>
+    // If script.js exists it will override; this ensures immediate response
+    (function(){
+      const sel = document.getElementById('hallSelect');
+      if(!sel) return;
+      sel.addEventListener('change', function(){
+        const v = this.value;
+        document.querySelectorAll('.hall-block').forEach(b => b.style.display = 'none');
+        const id = v + '-block';
+        const el = document.getElementById(id);
+        if(el) el.style.display = 'flex';
+      });
+    })();
+  </script>
+
+</body>
+</html>

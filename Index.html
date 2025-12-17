@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cineplex - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+
+  <header>
+    <h1 class="logo"> Cineplex</h1>
+  </header>
+
+
+  <section class="slider">
+    <div class="slides">
+
+
+      <div class="slide">
+        <img src="images/movie1.jpg" alt="Movie 1">
+        <div class="caption">Squid Game</div>
+      </div>
+
+      <div class="slide">
+        <img src="images/movie2.jpg" alt="Movie 2">
+        <div class="caption">Stranger Things</div>
+      </div>
+
+      
+      <div class="slide">
+        <img src="images/movie3.jpeg" alt="Movie 3">
+        <div class="caption">Cora line</div>
+      </div>
+
+      
+      <div class="slide">
+        <img src="images/movie4.jpg" alt="Movie 4">
+        <div class="caption">Peaky Blinders</div>
+      </div>
+
+    </div>
+  </section>
+
+
+<div class="btn-container">
+  <button class="glow-btn login" onclick="goToPage('login.html')">Login</button>
+  <button class="glow-btn signup" onclick="goToPage('signup.html')">Sign Up</button>
+</div>
+
+
+  <script>
+    
+    let index = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide() {
+      slides.forEach((slide, i) => {
+        slide.style.display = i === index ? 'block' : 'none';
+      });
+      index = (index + 1) % slides.length;
+    }
+
+    showSlide();
+    setInterval(showSlide, 3000); 
+  </script>
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

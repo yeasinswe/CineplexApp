@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Buy Tickets | Cineplex</title>
+
+  <!-- main theme css -->
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="main-body">
+  <div class="overlay"></div>
+
+  <!-- navbar (reuse your main-navbar) -->
+  <nav class="main-navbar">
+    <img src="images/logo.png" class="nav-logo" alt="logo">
+
+     <ul class="nav-menu">
+      <li><a href="main.html">Home</a></li>
+      <li><a href="show.html" >Showtimes</a></li>
+    <li><a class="active" href="buy.html">Buy Tickets</a></li>
+      <li><a href="tprice.html">Ticket Price</a></li>
+      <li><a href="hallinfo.html">Hall Info</a></li>
+      <li><a href="contact.html">Contacts</a></li>
+    </ul>
+
+    <!-- <ul class="nav-menu">
+      <li><a href="main.html">Home</a></li>
+      <li><a href="show.html">Showtime</a></li>
+      <li><a class="active" href="buy.html">Buy Tickets</a></li>
+    </ul> -->
+
+    <div class="nav-right">
+      <div class="search-box"><input placeholder="Search..."><img src="images/search.png"></div>
+      <div class="location-box">
+        <select id="buyHallSelect" onchange="buyHallChanged()">
+          <option value="bashundhara">Bashundhara</option>
+          <option value="dhanmondi">Dhanmondi</option>
+          <option value="uttara">Uttara</option>
+        </select>
+        <img src="images/location.png">
+      </div>
+    </div>
+  </nav>
+
+  <main style="width:90%; margin:140px auto 80px;">
+    <h1 class="st-title">Buy Tickets</h1>
+ 
+
+    <!-- Step controls -->
+    <section class="buy-steps">
+
+      <!-- Row 1: Date -->
+      <div class="step-row">
+        <div class="step-col">
+          <label class="step-label">Select Date</label>
+          <div id="dateList" class="date-list"></div>
+        </div>
+
+        <!-- Row 1: Movie -->
+        <div class="step-col">
+          <label class="step-label">Select Movie</label>
+          <div id="movieList" class="movie-list"></div>
+        </div>
+
+        <!-- Row 1: Time -->
+        <div class="step-col">
+          <label class="step-label">Select Time</label>
+          <div id="timeList" class="time-list"></div>
+        </div>
+      </div>
+
+      <!-- Row 2: Price types + qty -->
+      <div class="step-row">
+        <div class="price-card">
+          <label class="step-label">Select Seat Type (Price)</label>
+          <div class="price-options">
+            <button class="price-btn" data-type="VIP" data-price="1000">VIP — BDT 1000</button>
+            <button class="price-btn" data-type="Special" data-price="750">Special — BDT 750</button>
+            <button class="price-btn" data-type="Normal" data-price="450">Normal — BDT 450</button>
+          </div>
+        </div>
+
+        <div class="qty-card">
+          <label class="step-label">Ticket Quantity</label>
+          <div class="qty-box">
+            <button id="qtyMinus" class="qty-btn">-</button>
+            <div id="qtyNumber" class="qty-num">0</div>
+            <button id="qtyPlus" class="qty-btn">+</button>
+          </div>
+          <p class="muted">Max 10 tickets</p>
+        </div>
+
+        <div class="price-summary">
+          <label class="step-label">Price Summary</label>
+          <div class="summary-box">
+            <p>Type: <span id="summaryType">--</span></p>
+            <p>Unit Price: <span id="summaryUnit">--</span></p>
+            <p>Quantity: <span id="summaryQty">0</span></p>
+            <h3>Total: BDT <span id="summaryTotal">0</span></h3>
+            <button id="openSeatMapBtn" class="glow-btn" disabled>Choose Seats</button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Seat map modal panel (hidden by default) -->
+    <section class="seat-panel" id="seatPanel" aria-hidden="true">
+      <div class="seat-panel-inner">
+        <div class="seat-panel-header">
+          <h3>Select Seats</h3>
+          <button class="close-seat" onclick="closeSeatPanel()">✕</button>
+        </div>
+
+        <div class="seat-grid-wrap">
+          <div id="seatGrid" class="seat-grid"></div>
+        </div>
+
+        <div class="seat-panel-footer">
+          <p>Selected seats: <span id="selectedSeatsText">—</span></p>
+          <button class="glow-btn" id="payNowBtn" disabled>Pay Now</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

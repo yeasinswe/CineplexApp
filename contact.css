@@ -1,0 +1,103 @@
+/* CONTACT PAGE CUSTOM STYLES
+   ———————————————————————————————— */
+
+.contact-container {
+    width: 90%;
+    margin: 100px auto 60px;
+    color: #fff;
+    font-family: "Times New Roman", serif !important;
+   
+}
+
+.contact-title {
+    font-size: 42px;
+    text-shadow: 0 0 10px #e50914;
+    color: #ff0000;
+    margin-bottom: 150px;
+    margin-right: 40px;
+}
+
+.contact-sub {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.contact-flex {
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+/* LEFT BOX */
+.contact-info-box {
+    flex: 1;
+    min-width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.60);
+    border: 2px solid rgba(229,9,20,0.2);
+    box-shadow: 0 0 20px rgba(229,9,20,0.1);
+}
+
+/* RIGHT FORM */
+.contact-form {
+    flex: 1;
+    min-width: 320px;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(0,0,0,0.60);
+    border: 2px solid rgba(229,9,20,0.2);
+    box-shadow: 0 0 20px rgba(229,9,20,0.1);
+}
+
+.contact-form h2 {
+    color: #ff0000;
+    text-shadow: 0 0 7px #e50914;
+    margin-bottom: 15px;
+}
+
+.contact-form label {
+    display: block;
+    margin: 12px 0 4px;
+    font-size: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 10px;
+    font-size: 17px;
+    font-family: "Times New Roman", serif;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    height: 140px;
+}
+
+.contact-submit {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    background: #e50914;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.contact-submit:hover {
+    background: #ff1a24;
+    box-shadow: 0 0 12px #e50914;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .contact-flex { flex-direction: column; }
+}

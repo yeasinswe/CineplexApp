@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payment | Cineplex</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="main-body">
+  <div class="overlay"></div>
+
+  <nav class="main-navbar">
+    <img src="images/logo.png" class="nav-logo" alt="logo">
+
+    <!-- <ul class="nav-menu">
+      <li><a href="main.html">Home</a></li>
+      <li><a href="buy.html">Buy Tickets</a></li>
+      <li><a class="active" href="#">Payment</a></li>
+    </ul> -->
+
+
+ <ul class="nav-menu">
+      <li><a href="main.html">Home</a></li>
+      <li><a href="show.html" >Showtimes</a></li>
+    <li><a  href="buy.html">Buy Tickets</a></li>
+      <li><a href="tprice.html">Ticket Price</a></li>
+      <li><a href="hallinfo.html">Hall Info</a></li>
+      <li><a href="contact.html">Contacts</a></li>
+       <li><a class="active" href="#">Payment</a></li>
+    </ul>
+
+
+
+    <div class="nav-right">
+      <div class="search-box"><input placeholder="Search..."><img src="icons/search.svg"></div>
+    </div>
+  </nav>
+
+  <main style="width:90%; margin:140px auto 80px;">
+    <h1 class="st-title">Payment</h1> <br>
+
+    <!-- <p>Choose your payment method and follow the instructions.</p><br> -->
+
+    <div class="pay-options">
+      <button class="pay-opt" data-method="bkash">Bkash</button>
+      <button class="pay-opt" data-method="rocket">Rocket</button>
+      <button class="pay-opt" data-method="nagad">Nagad</button>
+      <button class="pay-opt" data-method="bank">Bank</button>
+    </div>
+
+    <div id="payDetail" class="pay-detail">
+      <!-- after clicking option, details appear here -->
+      <p class="muted">Choose a payment method to see instructions.</p>
+    </div>
+  </main>
+</body>
+</html>
